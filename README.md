@@ -18,14 +18,4 @@ Landing page moderna com chat interativo para recomendação personalizada de pl
 - CSS Grid + Flexbox
 - Design System com tons verdes da Herbalife
 - Totalmente responsivo (mobile-first)
-
-## 📁 Estrutura do Projeto
-
  
-├── src/
-│   ├── main.js                 # Inicialização da landing page
-│   ├── style.css               # Estilos globais
-│   └── components/
-│       └── chat/
-│           ├── main.js         # Lógica completa do chat
-│           └── style.css       # Estilos do chat
